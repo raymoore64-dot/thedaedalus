@@ -1,0 +1,11 @@
+body{margin:0;background:#0c0a09;color:#d9d0be;font:17px/1.65 Georgia,"Times New Roman",serif}
+main{max-width:720px;margin:0 auto;padding:48px 22px}
+h1{font:700 32px/1.2 "Courier New",Courier,ui-monospace,monospace;letter-spacing:.14em;margin:0;text-transform:uppercase;color:#d9d0be}
+h1 span{display:block;color:#c24b3e}
+.sub{margin-top:12px;color:#d6b98a;font:700 12px/1.5 "Courier New",ui-monospace,monospace;letter-spacing:.24em;text-transform:uppercase}
+h2{color:#d6b98a;font:700 13px/1.4 "Courier New",ui-monospace,monospace;letter-spacing:.2em;text-transform:uppercase;margin-top:40px;border-bottom:1px solid #3a332b;padding-bottom:6px}
+a{color:#d6b98a}
+.card{background:#d9d0be;color:#1d1a16;border-radius:2px;padding:16px 18px;margin:12px 0}
+.card a{color:#8a2f2a}
+.warn{border-left:4px solid #8a2f2a}
+footer{margin-top:52px;color:#6b6157;font:13px/1.5 "Courier New",ui-monospace,monospace;letter-spacing:.08em}
